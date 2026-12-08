@@ -40,11 +40,11 @@ const MedicalEscortService = () => {
 
     // Dynamic Title & Meta for Client-Side Navigation
     const pageTitle = isEn
-      ? "Medical Escort Service for Seniors in Hanoi – from 390,000 VND | ANTCARE"
-      : "Dịch vụ đưa người cao tuổi đi khám tại Hà Nội – từ 390.000đ | ANTCARE";
+      ? "Medical Escort Service for Seniors in Hanoi – from 450,000 VND | ANTCARE"
+      : "Dịch vụ đưa người cao tuổi đi khám tại Hà Nội – từ 450.000đ | ANTCARE";
     const pageDesc = isEn
-      ? "ANTCARE Medical Assistants with nursing backgrounds escort seniors to Hanoi hospitals: queuing, health insurance paperwork, doctor consultation accompaniment, detailed family reports. From 390,000 VND/visit."
-      : "Kiến Y tế ANTCARE có nền tảng điều dưỡng, đưa ông bà đi khám tại các bệnh viện Hà Nội: lấy số, làm thủ tục BHYT, đi cùng vào phòng khám, báo cáo cho gia đình. Từ 390.000đ/lần.";
+      ? "ANTCARE Medical Assistants with nursing backgrounds escort seniors to Hanoi hospitals: queuing, health insurance paperwork, doctor consultation accompaniment, detailed family reports. From 450,000 VND/visit."
+      : "Kiến Y tế ANTCARE có nền tảng điều dưỡng, đưa ông bà đi khám tại các bệnh viện Hà Nội: lấy số, làm thủ tục BHYT, đi cùng vào phòng khám, báo cáo cho gia đình. Từ 450.000đ/lần.";
     const canonicalUrl = "https://antcare.vn/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi";
 
     document.title = pageTitle;
@@ -245,7 +245,7 @@ const MedicalEscortService = () => {
             <p className="text-sm sm:text-base text-slate-700 font-medium">
               {tr('Chỉ từ', 'From')}{' '}
               <span className="text-[#FD711A] font-bold text-lg">
-                {tr('390.000đ/lần', '390,000 VND/visit')}
+                {tr('450.000đ/lần', '450,000 VND/visit')}
               </span>{' '}
               · {tr('Nhận ông bà tại Hà Nội và các tỉnh miền Bắc', 'Serving seniors in Hanoi and Northern provinces')} · {tr('Gọi', 'Call')}{' '}
               <a href="tel:0969032360" className="text-[#6633B4] font-bold hover:underline">0969 032 360</a>
@@ -522,7 +522,7 @@ const MedicalEscortService = () => {
                   <td className="py-3.5 px-4 sm:px-6 text-slate-600">
                     {tr('3 giờ', '3 hours')}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">390.000</td>
+                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">450.000</td>
                 </tr>
                 <tr className="hover:bg-purple-50/40 transition-colors bg-slate-50/50">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold">
@@ -531,7 +531,7 @@ const MedicalEscortService = () => {
                   <td className="py-3.5 px-4 sm:px-6 text-slate-600">
                     {tr('4 giờ', '4 hours')}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">490.000</td>
+                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">550.000</td>
                 </tr>
                 <tr className="hover:bg-purple-50/40 transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold">
@@ -540,7 +540,7 @@ const MedicalEscortService = () => {
                   <td className="py-3.5 px-4 sm:px-6 text-slate-600">
                     {tr('6 giờ', '6 hours')}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">690.000</td>
+                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">750.000</td>
                 </tr>
                 <tr className="hover:bg-purple-50/40 transition-colors bg-slate-50/50">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold">
@@ -549,7 +549,7 @@ const MedicalEscortService = () => {
                   <td className="py-3.5 px-4 sm:px-6 text-slate-600">
                     {tr('8 giờ', '8 hours')}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">790.000</td>
+                  <td className="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">950.000</td>
                 </tr>
                 <tr className="hover:bg-purple-50/40 transition-colors font-medium text-slate-600">
                   <td className="py-3.5 px-4 sm:px-6 italic">
@@ -857,8 +857,8 @@ const MedicalEscortService = () => {
               </summary>
               <p className="mt-3 text-xs sm:text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-3">
                 {tr(
-                  'Giá từ 390.000đ cho buổi khám dưới 3 giờ, 490.000đ dưới 4 giờ, 690.000đ dưới 6 giờ và 790.000đ dưới 8 giờ. Vượt giờ tính thêm 100.000đ mỗi giờ. Giá chưa gồm chi phí phương tiện đi lại, viện phí, xét nghiệm và thuốc.',
-                  'Prices start from 390,000 VND for visits up to 3 hours, 490,000 VND up to 4 hours, 690,000 VND up to 6 hours, and 790,000 VND up to 8 hours. Overtime is 100,000 VND/hour. Excludes travel fares, hospital fees, lab tests, and medicines.'
+                  'Giá từ 450.000đ cho buổi khám dưới 3 giờ, 550.000đ dưới 4 giờ, 750.000đ dưới 6 giờ và 950.000đ dưới 8 giờ. Vượt giờ tính thêm 100.000đ mỗi giờ. Giá chưa gồm chi phí phương tiện đi lại, viện phí, xét nghiệm và thuốc.',
+                  'Prices start from 450,000 VND for visits up to 3 hours, 550,000 VND up to 4 hours, 750,000 VND up to 6 hours, and 950,000 VND up to 8 hours. Overtime is 100,000 VND/hour. Excludes travel fares, hospital fees, lab tests, and medicines.'
                 )}
               </p>
             </details>

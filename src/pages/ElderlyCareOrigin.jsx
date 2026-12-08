@@ -247,17 +247,17 @@ const ElderlyCareOrigin = () => {
                   <td className="py-3 px-4 font-semibold text-[#1C1917]" rowSpan={4}>Đồng Hành Khám Bệnh</td>
                   <td className="py-3 px-4">Khám nhanh buổi sáng (≤ 3 giờ)</td>
                   <td className="py-3 px-4">Theo buổi</td>
-                  <td className="py-3 px-4 text-right font-bold text-[#FD711A]">390.000 / lần</td>
+                  <td className="py-3 px-4 text-right font-bold text-[#FD711A]">450.000 / lần</td>
                 </tr>
                 <tr className="hover:bg-[#FAF8F5] bg-[#FAF8F5]/50">
                   <td className="py-3 px-4">Khám tiêu chuẩn nửa ngày (≤ 4 giờ)</td>
                   <td className="py-3 px-4">Theo buổi</td>
-                  <td className="py-3 px-4 text-right font-bold text-[#FD711A]">490.000 / lần</td>
+                  <td className="py-3 px-4 text-right font-bold text-[#FD711A]">550.000 / lần</td>
                 </tr>
                 <tr className="hover:bg-[#FAF8F5] bg-[#FAF8F5]/50">
                   <td className="py-3 px-4">Khám chuyên sâu cả ngày (≤ 6–8 giờ)</td>
                   <td className="py-3 px-4">Theo buổi</td>
-                  <td className="py-3 px-4 text-right font-bold text-[#FD711A]">600.000 – 690.000 / lần</td>
+                  <td className="py-3 px-4 text-right font-bold text-[#FD711A]">750.000 – 950.000 / lần</td>
                 </tr>
                 <tr className="hover:bg-[#FAF8F5] bg-[#FAF8F5]/50">
                   <td className="py-3 px-4">Phụ phí vượt giờ</td>

@@ -131,11 +131,11 @@ function App() {
       if (metaDesc) metaDesc.content = "Quy định và điều khoản sử dụng dịch vụ trợ lý chăm sóc sức khỏe ANTCARE – Kiến chăm tổ.";
     } else if (cleanPath === '/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi') {
       document.title = isEnglish
-        ? "Medical Escort Service for Seniors in Hanoi – from 390,000 VND | ANTCARE"
-        : "Dịch vụ đưa người cao tuổi đi khám tại Hà Nội – từ 390.000đ | ANTCARE";
+        ? "Medical Escort Service for Seniors in Hanoi – from 450,000 VND | ANTCARE"
+        : "Dịch vụ đưa người cao tuổi đi khám tại Hà Nội – từ 450.000đ | ANTCARE";
       if (metaDesc) metaDesc.content = isEnglish
-        ? "ANTCARE Medical Assistants with nursing backgrounds escort seniors to Hanoi hospitals: queuing, health insurance paperwork, doctor consultation accompaniment, detailed family reports. From 390,000 VND/visit."
-        : "Kiến Y tế ANTCARE có nền tảng điều dưỡng, đưa ông bà đi khám tại các bệnh viện Hà Nội: lấy số, làm thủ tục BHYT, đi cùng vào phòng khám, báo cáo cho gia đình. Từ 390.000đ/lần.";
+        ? "ANTCARE Medical Assistants with nursing backgrounds escort seniors to Hanoi hospitals: queuing, health insurance paperwork, doctor consultation accompaniment, detailed family reports. From 450,000 VND/visit."
+        : "Kiến Y tế ANTCARE có nền tảng điều dưỡng, đưa ông bà đi khám tại các bệnh viện Hà Nội: lấy số, làm thủ tục BHYT, đi cùng vào phòng khám, báo cáo cho gia đình. Từ 450.000đ/lần.";
       if (canonicalLink) canonicalLink.href = "https://antcare.vn/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi";
       if (ogUrl) ogUrl.content = "https://antcare.vn/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi";
     }

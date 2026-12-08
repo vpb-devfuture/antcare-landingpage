@@ -457,8 +457,8 @@ export function runPrerender() {
   // 2. TRANG DỊCH VỤ (/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi)
   // ==========================================
   const serviceUrl = "https://antcare.vn/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi";
-  const serviceTitle = "Dịch vụ đưa người cao tuổi đi khám tại Hà Nội – từ 390.000đ | ANTCARE";
-  const serviceDesc = "Kiến Y tế ANTCARE có nền tảng điều dưỡng, đưa ông bà đi khám tại các bệnh viện Hà Nội: lấy số, làm thủ tục BHYT, đi cùng vào phòng khám, báo cáo cho gia đình. Từ 390.000đ/lần.";
+  const serviceTitle = "Dịch vụ đưa người cao tuổi đi khám tại Hà Nội – từ 450.000đ | ANTCARE";
+  const serviceDesc = "Kiến Y tế ANTCARE có nền tảng điều dưỡng, đưa ông bà đi khám tại các bệnh viện Hà Nội: lấy số, làm thủ tục BHYT, đi cùng vào phòng khám, báo cáo cho gia đình. Từ 450.000đ/lần.";
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
@@ -506,7 +506,7 @@ export function runPrerender() {
             "name": "Dịch vụ đưa người cao tuổi đi khám của ANTCARE giá bao nhiêu?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Giá từ 390.000đ cho buổi khám dưới 3 giờ, 490.000đ dưới 4 giờ, 690.000đ dưới 6 giờ và 790.000đ dưới 8 giờ. Vượt giờ tính thêm 100.000đ mỗi giờ. Giá chưa gồm chi phí phương tiện đi lại, viện phí, xét nghiệm và thuốc."
+              "text": "Giá từ 450.000đ cho buổi khám dưới 3 giờ, 550.000đ dưới 4 giờ, 750.000đ dưới 6 giờ và 950.000đ dưới 8 giờ. Vượt giờ tính thêm 100.000đ mỗi giờ. Giá chưa gồm chi phí phương tiện đi lại, viện phí, xét nghiệm và thuốc."
             }
           },
           {
@@ -597,7 +597,7 @@ export function runPrerender() {
         </p>
         <div class="bg-gradient-to-r from-purple-50 via-orange-50/50 to-white p-4 sm:p-5 rounded-2xl border border-purple-100 mb-6">
           <p class="text-sm sm:text-base text-slate-700 font-medium">
-            Chỉ từ <span className="text-[#FD711A] font-bold text-lg">390.000đ/lần</span> · Nhận ông bà tại Hà Nội và các tỉnh miền Bắc · Gọi <a href="tel:0969032360" class="text-[#6633B4] font-bold hover:underline">0969 032 360</a>
+            Chỉ từ <span className="text-[#FD711A] font-bold text-lg">450.000đ/lần</span> · Nhận ông bà tại Hà Nội và các tỉnh miền Bắc · Gọi <a href="tel:0969032360" class="text-[#6633B4] font-bold hover:underline">0969 032 360</a>
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3">
@@ -678,10 +678,10 @@ export function runPrerender() {
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-100 text-slate-800">
-              <tr><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 3 giờ)</td><td class="py-3.5 px-4 sm:px-6">3 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">390.000</td></tr>
-              <tr class="bg-slate-50/50"><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 4 giờ)</td><td class="py-3.5 px-4 sm:px-6">4 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">490.000</td></tr>
-              <tr><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 6 giờ)</td><td class="py-3.5 px-4 sm:px-6">6 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">690.000</td></tr>
-              <tr class="bg-slate-50/50"><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 8 giờ)</td><td class="py-3.5 px-4 sm:px-6">8 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">790.000</td></tr>
+              <tr><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 3 giờ)</td><td class="py-3.5 px-4 sm:px-6">3 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">450.000</td></tr>
+              <tr class="bg-slate-50/50"><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 4 giờ)</td><td class="py-3.5 px-4 sm:px-6">4 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">550.000</td></tr>
+              <tr><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 6 giờ)</td><td class="py-3.5 px-4 sm:px-6">6 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">750.000</td></tr>
+              <tr class="bg-slate-50/50"><td class="py-3.5 px-4 sm:px-6 font-semibold">Khám bệnh (≤ 8 giờ)</td><td class="py-3.5 px-4 sm:px-6">8 giờ</td><td class="py-3.5 px-4 sm:px-6 font-bold text-[#FD711A] text-right">950.000</td></tr>
               <tr class="font-medium text-slate-600"><td class="py-3 px-4 sm:px-6 italic">Vượt giờ</td><td class="py-3 px-4 sm:px-6 italic">Mỗi giờ</td><td class="py-3 px-4 sm:px-6 font-semibold text-right">100.000</td></tr>
             </tbody>
           </table>
@@ -778,7 +778,7 @@ export function runPrerender() {
         <div class="space-y-4">
           <details class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm" open>
             <summary class="font-bold text-slate-900 cursor-pointer text-sm sm:text-base">1. Dịch vụ đưa người cao tuổi đi khám của ANTCARE giá bao nhiêu?</summary>
-            <p class="mt-3 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-3">Giá từ 390.000đ cho buổi khám dưới 3 giờ, 490.000đ dưới 4 giờ, 690.000đ dưới 6 giờ và 790.000đ dưới 8 giờ. Vượt giờ tính thêm 100.000đ mỗi giờ. Giá chưa gồm chi phí phương tiện đi lại, viện phí, xét nghiệm và thuốc.</p>
+            <p class="mt-3 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-3">Giá từ 450.000đ cho buổi khám dưới 3 giờ, 550.000đ dưới 4 giờ, 750.000đ dưới 6 giờ và 950.000đ dưới 8 giờ. Vượt giờ tính thêm 100.000đ mỗi giờ. Giá chưa gồm chi phí phương tiện đi lại, viện phí, xét nghiệm và thuốc.</p>
           </details>
           <details class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm" open>
             <summary class="font-bold text-slate-900 cursor-pointer text-sm sm:text-base">2. Thời gian dịch vụ được tính từ lúc nào?</summary>
@@ -1166,17 +1166,17 @@ export function runPrerender() {
               <tr>
                 <td class="p-4 font-semibold text-[#1C1917]">Đồng Hành Đi Khám – Buổi sáng</td>
                 <td class="p-4 text-slate-600">Khám nhanh buổi sáng (≤ 3 giờ), đón tận nhà, làm thủ tục</td>
-                <td class="p-4 text-right font-bold text-[#FD711A]">390.000đ / lần</td>
+                <td class="p-4 text-right font-bold text-[#FD711A]">450.000đ / lần</td>
               </tr>
               <tr>
                 <td class="p-4 font-semibold text-[#1C1917]">Đồng Hành Đi Khám – Nửa ngày</td>
                 <td class="p-4 text-slate-600">Khám tiêu chuẩn (≤ 4 giờ), phù hợp xét nghiệm máu, chụp chiếu</td>
-                <td class="p-4 text-right font-bold text-[#FD711A]">490.000đ / lần</td>
+                <td class="p-4 text-right font-bold text-[#FD711A]">550.000đ / lần</td>
               </tr>
               <tr>
                 <td class="p-4 font-semibold text-[#1C1917]">Đồng Hành Đi Khám – Cả ngày</td>
                 <td class="p-4 text-slate-600">Khám chuyên sâu (≤ 6–8 giờ), hỗ trợ nhiều chuyên khoa</td>
-                <td class="p-4 text-right font-bold text-[#FD711A]">600.000đ – 690.000đ / lần</td>
+                <td class="p-4 text-right font-bold text-[#FD711A]">750.000đ – 950.000đ / lần</td>
               </tr>
               <tr>
                 <td class="p-4 font-semibold text-[#1C1917]">An Tâm Nhà Cửa</td>

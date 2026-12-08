@@ -111,7 +111,7 @@ const AboutUs = () => {
                       "@id": "https://antcare.vn/#dong-hanh-di-kham",
                       "name": "Đồng hành đi khám"
                     },
-                    "price": "390000",
+                    "price": "450000",
                     "priceCurrency": "VND",
                     "description": "Tối đa 3 giờ"
                   },
@@ -198,7 +198,7 @@ const AboutUs = () => {
               "name": "ANTCARE có những dịch vụ nào?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "ANTCARE có ba dịch vụ: Trợ lý Sức khỏe (chăm sóc sức khỏe bán thời gian tại nhà, từ 990.000đ/tháng), Đồng hành đi khám (đưa người cao tuổi đi khám, từ 390.000đ/3 giờ) và An tâm cửa nhà (an toàn nhà ở và việc nhà cho người cao tuổi)."
+                "text": "ANTCARE có ba dịch vụ: Trợ lý Sức khỏe (chăm sóc sức khỏe bán thời gian tại nhà, từ 990.000đ/tháng), Đồng hành đi khám (đưa người cao tuổi đi khám, từ 450.000đ/3 giờ) và An tâm cửa nhà (an toàn nhà ở và việc nhà cho người cao tuổi)."
               }
             },
             {
@@ -277,7 +277,7 @@ const AboutUs = () => {
     },
     {
       q: "ANTCARE có những dịch vụ nào?",
-      a: "ANTCARE có ba dịch vụ: Trợ lý Sức khỏe (chăm sóc sức khỏe bán thời gian tại nhà, từ 990.000đ/tháng), Đồng hành đi khám (đưa người cao tuổi đi khám, từ 390.000đ/3 giờ) và An tâm cửa nhà (an toàn nhà ở và việc nhà cho người cao tuổi)."
+      a: "ANTCARE có ba dịch vụ: Trợ lý Sức khỏe (chăm sóc sức khỏe bán thời gian tại nhà, từ 990.000đ/tháng), Đồng hành đi khám (đưa người cao tuổi đi khám, từ 450.000đ/3 giờ) và An tâm cửa nhà (an toàn nhà ở và việc nhà cho người cao tuổi)."
     },
     {
       q: "ANTCARE bán những sản phẩm gì?",
@@ -579,7 +579,7 @@ const AboutUs = () => {
                   <p className="text-xs text-slate-400">Gói 3h, 4h, 6h, 8h; chi phí đi lại tính riêng theo thực tế</p>
                 </div>
                 <div className="pt-2 border-t border-slate-100 flex items-center justify-between">
-                  <span className="text-xs font-bold text-earth-orange-bright">Từ 390.000đ/3 giờ</span>
+                  <span className="text-xs font-bold text-earth-orange-bright">Từ 450.000đ/3 giờ</span>
                   <a href="/#dong-hanh-di-kham" className="text-xs font-bold text-primary hover:underline">Chi tiết →</a>
                 </div>
               </div>

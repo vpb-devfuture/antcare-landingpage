@@ -731,26 +731,26 @@ const LandingPage = () => {
               </td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 3 giờ)", "Medical Checkup (≤ 3 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("3 giờ", "3 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">390.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">390.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">450.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">450.000</td>
             </tr>
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 4 giờ)", "Medical Checkup (≤ 4 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("4 giờ", "4 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">490.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">490.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">550.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">550.000</td>
             </tr>
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 6 giờ)", "Medical Checkup (≤ 6 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("6 giờ", "6 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">690.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">600.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">750.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">750.000</td>
             </tr>
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 8 giờ)", "Medical Checkup (≤ 8 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("8 giờ", "8 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">790.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">690.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">950.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">950.000</td>
             </tr>
             <tr className="border-b-2 border-surface-lavender/80 hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Vượt giờ", "Overtime")}</td>
@@ -834,7 +834,7 @@ const LandingPage = () => {
                 <span className="text-[11px] text-on-surface-variant">{tr("3 giờ", "3 hours")}</span>
               </div>
               <div className="text-right">
-                <span className="font-bold text-earth-orange-bright">390.000đ</span>
+                <span className="font-bold text-earth-orange-bright">450.000đ</span>
               </div>
             </div>
             <div className="flex justify-between items-center pb-2 border-b border-surface-lavender/50">
@@ -843,7 +843,7 @@ const LandingPage = () => {
                 <span className="text-[11px] text-on-surface-variant">{tr("4 giờ", "4 hours")}</span>
               </div>
               <div className="text-right">
-                <span className="font-bold text-earth-orange-bright">490.000đ</span>
+                <span className="font-bold text-earth-orange-bright">550.000đ</span>
               </div>
             </div>
             <div className="flex justify-between items-center pb-2 border-b border-surface-lavender/50">
@@ -852,8 +852,7 @@ const LandingPage = () => {
                 <span className="text-[11px] text-on-surface-variant">{tr("6 giờ", "6 hours")}</span>
               </div>
               <div className="text-right">
-                <span className="text-[11px] text-on-surface-variant line-through block">690.000đ</span>
-                <span className="font-bold text-earth-orange-bright">600.000đ</span>
+                <span className="font-bold text-earth-orange-bright">750.000đ</span>
               </div>
             </div>
             <div className="flex justify-between items-center pb-2 border-b border-surface-lavender/50">
@@ -862,8 +861,7 @@ const LandingPage = () => {
                 <span className="text-[11px] text-on-surface-variant">{tr("8 giờ", "8 hours")}</span>
               </div>
               <div className="text-right">
-                <span className="text-[11px] text-on-surface-variant line-through block">790.000đ</span>
-                <span className="font-bold text-earth-orange-bright">690.000đ</span>
+                <span className="font-bold text-earth-orange-bright">950.000đ</span>
               </div>
             </div>
             <div className="flex justify-between items-center">

@@ -1,37 +1,5 @@
 [
   {
-    "id": "products",
-    "path": "/#quan-lot-tham-hut",
-    "i18nKey": "menu.products"
-  },
-  {
-    "id": "about",
-    "path": "/ve-chung-toi",
-    "i18nKey": "menu.about"
-  },
-  {
-    "id": "handbook",
-    "path": "/kinh-nguyet",
-    "i18nKey": "menu.handbook",
-    "children": [
-      {
-        "id": "handbook_period",
-        "path": "/kinh-nguyet",
-        "i18nKey": "menu.handbook_period"
-      },
-      {
-        "id": "handbook_incontinence",
-        "path": "/son-tieu",
-        "i18nKey": "menu.handbook_incontinence"
-      }
-    ]
-  },
-  {
-    "id": "news",
-    "path": "/news",
-    "i18nKey": "menu.news"
-  },
-  {
     "id": "services",
     "path": "/dich-vu",
     "i18nKey": "menu.services",
@@ -72,5 +40,37 @@
         "i18nKey": "menu.service_process"
       }
     ]
+  },
+  {
+    "id": "products",
+    "path": "/#quan-lot-tham-hut",
+    "i18nKey": "menu.products"
+  },
+  {
+    "id": "about",
+    "path": "/ve-chung-toi",
+    "i18nKey": "menu.about"
+  },
+  {
+    "id": "handbook",
+    "path": "/kinh-nguyet",
+    "i18nKey": "menu.handbook",
+    "children": [
+      {
+        "id": "handbook_period",
+        "path": "/kinh-nguyet",
+        "i18nKey": "menu.handbook_period"
+      },
+      {
+        "id": "handbook_incontinence",
+        "path": "/son-tieu",
+        "i18nKey": "menu.handbook_incontinence"
+      }
+    ]
+  },
+  {
+    "id": "news",
+    "path": "/news",
+    "i18nKey": "menu.news"
   }
 ]

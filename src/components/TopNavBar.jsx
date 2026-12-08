@@ -124,7 +124,7 @@ const TopNavBar = () => {
                   item.path.includes('#') ? (
                     <a
                       href={item.path}
-                      className="flex items-center gap-1 px-3 py-2 rounded-full text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 transition-all text-[15px] font-medium"
+                      className="flex items-center gap-1 px-2.5 lg:px-3 py-2 rounded-full text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 transition-all text-[14px] lg:text-[15px] font-medium whitespace-nowrap"
                       onClick={(e) => handleNavClick(e, item.path)}
                     >
                       <span dangerouslySetInnerHTML={{ __html: t(item.i18nKey) }} /> <span className="text-[9px] group-hover:text-earth-orange-bright">▼</span>
@@ -132,14 +132,14 @@ const TopNavBar = () => {
                   ) : (
                     <Link
                       to={item.path}
-                      className="flex items-center gap-1 px-3 py-2 rounded-full text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 transition-all text-[15px] font-medium"
+                      className="flex items-center gap-1 px-2.5 lg:px-3 py-2 rounded-full text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 transition-all text-[14px] lg:text-[15px] font-medium whitespace-nowrap"
                       onClick={() => window.scrollTo(0, 0)}
                     >
                       <span dangerouslySetInnerHTML={{ __html: t(item.i18nKey) }} /> <span className="text-[9px] group-hover:text-earth-orange-bright">▼</span>
                     </Link>
                   )
                 ) : (
-                  <button className="flex items-center gap-1 px-3 py-2 rounded-full text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 transition-all text-[15px] font-medium">
+                  <button className="flex items-center gap-1 px-2.5 lg:px-3 py-2 rounded-full text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 transition-all text-[14px] lg:text-[15px] font-medium whitespace-nowrap">
                     <span dangerouslySetInnerHTML={{ __html: t(item.i18nKey) }} /> <span className="text-[9px] group-hover:text-earth-orange-bright">▼</span>
                   </button>
                 )}
@@ -172,14 +172,14 @@ const TopNavBar = () => {
                 <Link
                   key={item.id}
                   to={item.path}
-                  className="group flex items-center gap-1 px-3 py-2 rounded-full transition-all text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 text-[15px] font-medium"
+                  className="group flex items-center gap-1 px-2.5 lg:px-3 py-2 rounded-full transition-all text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 text-[14px] lg:text-[15px] font-medium whitespace-nowrap"
                   onClick={() => window.scrollTo(0, 0)}
                   dangerouslySetInnerHTML={{ __html: t(item.i18nKey) }}
                 />
               ) : (
                 <a
                   key={item.id}
-                  className="group flex items-center gap-1 px-3 py-2 rounded-full transition-all text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 text-[15px] font-medium"
+                  className="group flex items-center gap-1 px-2.5 lg:px-3 py-2 rounded-full transition-all text-plum-deep hover:text-earth-orange-bright hover:bg-earth-orange-bright/10 text-[14px] lg:text-[15px] font-medium whitespace-nowrap"
                   href={item.path}
                   onClick={(e) => handleNavClick(e, item.path)}
                   dangerouslySetInnerHTML={{ __html: t(item.i18nKey) }}
