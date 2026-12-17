@@ -42,9 +42,9 @@
     ]
   },
   {
-    "id": "products",
-    "path": "/quan-lot-tham-hut",
-    "i18nKey": "menu.products"
+    "id": "en_landing",
+    "path": "/en/hospital-escort-hanoi/",
+    "i18nKey": "menu.en_landing"
   },
   {
     "id": "about",

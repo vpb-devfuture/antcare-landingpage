@@ -48,6 +48,7 @@ const Footer = () => {
             <li><Link className="md:hover:text-earth-orange-bright transition-colors" to="/news">{isEn ? 'News & Escort Care' : 'Tin tức & Đồng hành đi khám'}</Link></li>
             <li><Link className="md:hover:text-earth-orange-bright transition-colors" to="/privacy-policy">{isEn ? 'Privacy Policy' : 'Chính sách bảo mật'}</Link></li>
             <li><Link className="md:hover:text-earth-orange-bright transition-colors" to="/terms-of-use">{isEn ? 'Terms of Use' : 'Điều khoản sử dụng'}</Link></li>
+            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/en/hospital-escort-hanoi/">English</a></li>
           </ul>
         </div>
 

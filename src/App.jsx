@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
+import EnglishLanding from './pages/EnglishLanding';
 import AboutUsNew from './pages/AboutUsNew';
 import LandingPage from './pages/LandingPage';
 import MedicalEscortService from './pages/MedicalEscortService';
@@ -161,6 +162,8 @@ function App() {
     <Routes>
       <Route path="/" element={<Layout />}>
         <Route index element={<LandingPage />} />
+        <Route path="en/hospital-escort-hanoi" element={<EnglishLanding />} />
+        <Route path="en" element={<Navigate to="/en/hospital-escort-hanoi/" replace />} />
         <Route path="dich-vu" element={<LandingPage />} />
         <Route path="cham-soc-nguoi-cao-tuoi" element={<LandingPage />} />
         <Route path="giai-phap-cham-soc" element={<LandingPage />} />

@@ -72,7 +72,11 @@ export function runPrerender() {
     jsonLd,
     priority = '0.8',
     changefreq = 'weekly',
-    lastmod = new Date().toISOString().split('T')[0]
+    lastmod = new Date().toISOString().split('T')[0],
+    lang = 'vi',
+    extraHead = '',
+    ogLocale = '',
+    xhtmlLinks = []
   }) {
     const isRoot = relativeUrl === '/' || relativeUrl === '';
     const cleanPath = relativeUrl.replace(/^\//, '').replace(/\/$/, '');
@@ -80,6 +84,11 @@ export function runPrerender() {
     fs.mkdirSync(targetDir, { recursive: true });
 
     let pageHtml = baseHtml;
+
+    // 0. <html lang="...">
+    if (lang) {
+      pageHtml = pageHtml.replace(/<html\s+lang="[^"]*"/i, `<html lang="${lang}"`);
+    }
 
     // 1. Title
     pageHtml = pageHtml.replace(/<title>[\s\S]*?<\/title>/i, `<title>${title}</title>`);
@@ -108,6 +117,17 @@ export function runPrerender() {
       pageHtml = pageHtml.replace(/<meta property="og:image" content=".*?" \/>/i, `<meta property="og:image" content="${fullImg}" />`);
     }
 
+    if (ogLocale) {
+      if (pageHtml.includes('property="og:locale"')) {
+        pageHtml = pageHtml.replace(/<meta property="og:locale" content=".*?" \/>/i, `<meta property="og:locale" content="${ogLocale}" />`);
+      } else {
+        pageHtml = pageHtml.replace('</head>', `  <meta property="og:locale" content="${ogLocale}" />\n</head>`);
+      }
+    }
+    if (extraHead) {
+      pageHtml = pageHtml.replace('</head>', `${extraHead}\n</head>`);
+    }
+
     // 5. Injects JSON-LD (Replace existing ld+json or append)
     if (jsonLd) {
       const jsonLdStr = `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n</script>`;
@@ -132,7 +152,8 @@ export function runPrerender() {
       loc: canonical,
       lastmod,
       changefreq,
-      priority
+      priority,
+      xhtmlLinks
     });
   }
 
@@ -1254,7 +1275,220 @@ export function runPrerender() {
     bodyContent: serviceBodyContent,
     jsonLd: serviceMainJsonLd,
     priority: '1.0',
-    changefreq: 'daily'
+    changefreq: 'daily',
+    extraHead: `  <link rel="alternate" hreflang="en" href="https://antcare.vn/en/hospital-escort-hanoi/" />\n  <link rel="alternate" hreflang="vi" href="https://antcare.vn/" />\n  <link rel="alternate" hreflang="x-default" href="https://antcare.vn/" />`
+  });
+
+  // ==========================================
+  // 2D. TRANG TIẾNG ANH (/en/) CHO KHÁCH NƯỚC NGOÀI
+  // ==========================================
+  const siteInfoPath = path.join(rootDir, 'src', 'config', 'siteInfo.json');
+  const siteInfoData = JSON.parse(fs.readFileSync(siteInfoPath, 'utf8'));
+  const enHotline = siteInfoData.hotline || '0969 032 360';
+  const enHotlineTel = enHotline.replace(/\s+/g, '');
+  const enHotlineIntl = '+84' + enHotlineTel.replace(/^0/, '');
+  const enWhatsappDisplay = '+84 968 960 048';
+  const enWhatsappUrl = 'https://wa.me/84968960048';
+
+  const enFaqs = [
+    {
+      q: 'How much does a hospital escort cost in Hanoi?',
+      a: 'Hospital escort with ANTCARE starts from US$50 for up to 3 hours, including door-to-door pick-up and drop-off within Hanoi. Hospital fees, tests and medicine are paid separately at actual cost. Longer visits are priced on request.'
+    },
+    {
+      q: 'Do you pick me up from my hotel?',
+      a: 'Yes. We pick you up and take you back to your hotel, apartment or home anywhere in Hanoi.'
+    },
+    {
+      q: 'Do your companions speak English?',
+      a: 'Yes. Our companion speaks English and translates between you and the hospital staff during the whole visit.'
+    },
+    {
+      q: 'Can you book a hospital appointment for me?',
+      a: 'Yes. We help you choose a suitable hospital, book the appointment and handle registration on the day.'
+    },
+    {
+      q: 'Can you take care of a patient in hospital or at home?',
+      a: 'Yes. We provide patient care at the hospital or at home, by the day, night or several days. Contact us for a quote.'
+    },
+    {
+      q: 'Do you provide medical treatment?',
+      a: "No. We provide non-medical support only. Diagnosis and treatment are done by the hospital's doctors."
+    },
+    {
+      q: 'How do I book?',
+      a: `Message us on WhatsApp at ${enWhatsappDisplay}, or call/Zalo ${enHotline}. Please book at least one day in advance when possible.`
+    }
+  ];
+
+  const enBodyContent = `
+    <div class="bg-[#FEFCFB] text-[#1f1a2b]">
+      <section class="bg-gradient-to-br from-[#F6F1FC] via-white to-[#FFF4EC] border-b border-[#E6DFF2] py-12 sm:py-16">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#6633B4]/10 text-[#6633B4] text-xs font-bold uppercase tracking-wider mb-4">
+            <span class="w-2 h-2 rounded-full bg-[#FD711A]"></span>
+            Hanoi, Vietnam • English-Speaking Companion
+          </div>
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-[#2A1B3D] leading-tight tracking-tight mb-6">
+            Hospital Escort &amp; Patient Care in Hanoi for Foreigners
+          </h1>
+          <div class="bg-white/95 border border-[#E6DFF2] border-l-4 border-l-[#6633B4] rounded-2xl p-6 sm:p-7 shadow-sm mb-7">
+            <p class="font-semibold text-[#1f1a2b] leading-relaxed text-base sm:text-lg">
+              ANTCARE helps foreigners in Hanoi get through a hospital visit without the language barrier. Our companion picks you up at your door anywhere in Hanoi, books and registers your visit, translates between you and the doctor, guides you through tests and payment, and takes you back home. Hospital escort starts from US$50 for up to 3 hours. We also provide patient care at the hospital or at home (price on request).
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3.5">
+            <a href="${enWhatsappUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#FD711A] text-white font-bold text-sm sm:text-base shadow-lg">
+              WhatsApp: ${enWhatsappDisplay}
+            </a>
+            <a href="tel:${enHotlineTel}" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#6633B4] text-white font-bold text-sm sm:text-base shadow-lg">
+              Call / Zalo: ${enHotline}
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-12">
+        <section>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#FD711A]">What we do</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2A1B3D] mt-1 mb-6">Our services</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white border border-[#E6DFF2] rounded-3xl p-6 sm:p-7 shadow-xs">
+              <h3 class="text-xl font-bold text-[#1f1a2b] mb-4">1. Hospital escort — from US$50 / 3 hours</h3>
+              <ul class="list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">
+                <li>Door-to-door pick-up and drop-off anywhere in Hanoi</li>
+                <li>Booking and registration at the hospital</li>
+                <li>English–Vietnamese interpretation with doctors and nurses</li>
+                <li>Guidance through tests, imaging, payment and pharmacy</li>
+                <li>Written visit summary in English after the visit</li>
+                <li>Hospital fees, tests and medicine are not included and are paid at actual cost</li>
+                <li>Longer visits or trips outside Hanoi: price on request</li>
+              </ul>
+            </div>
+            <div class="bg-white border border-[#E6DFF2] rounded-3xl p-6 sm:p-7 shadow-xs">
+              <h3 class="text-xl font-bold text-[#1f1a2b] mb-4">2. Patient care at hospital or at home — price on request</h3>
+              <ul class="list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">
+                <li>Stay with the patient during a hospital stay</li>
+                <li>Help with meals, hygiene, moving around and medication reminders</li>
+                <li>Keep family members (in Vietnam or abroad) updated</li>
+                <li>Day, night or multi-day care, arranged to your needs</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="pt-8 border-t border-[#E6DFF2]">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#FD711A]">Simple Process</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2A1B3D] mt-1 mb-6">How it works</h2>
+          <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 list-decimal pl-5">
+            <li class="bg-[#FAF8FD] border border-[#E6DFF2] rounded-2xl p-5">Message us on WhatsApp, or call/Zalo, and tell us what you need.</li>
+            <li class="bg-[#FAF8FD] border border-[#E6DFF2] rounded-2xl p-5">We confirm the hospital, pick-up time and price.</li>
+            <li class="bg-[#FAF8FD] border border-[#E6DFF2] rounded-2xl p-5">Our companion picks you up and stays with you during the visit or care period.</li>
+            <li class="bg-[#FAF8FD] border border-[#E6DFF2] rounded-2xl p-5">You receive a summary and pay the remaining balance.</li>
+          </ol>
+        </section>
+
+        <section class="pt-8 border-t border-[#E6DFF2]">
+          <div class="bg-white border border-[#E6DFF2] rounded-3xl p-6 sm:p-8 shadow-xs">
+            <h2 class="text-2xl font-extrabold text-[#2A1B3D] mb-3">Hospitals we commonly support in Hanoi</h2>
+            <p class="text-slate-700 leading-relaxed">
+              We can accompany you to public and international hospitals in Hanoi, such as Bach Mai Hospital, Viet Duc Hospital, Hanoi French Hospital, Vinmec Times City and Hong Ngoc Hospital. Tell us where you want to go, or ask us to help you choose.
+            </p>
+          </div>
+        </section>
+
+        <section class="pt-4">
+          <div class="bg-[#FFF4EC] border border-[#FED7AA] border-l-4 border-l-[#FD711A] rounded-2xl p-6">
+            <h2 class="text-xl font-bold text-[#9A3412] mb-2">Important note</h2>
+            <p class="text-slate-800 leading-relaxed">
+              ANTCARE provides non-medical support: escort, interpretation and personal care. We do not diagnose or treat. Diagnosis and treatment are provided by the hospital's doctors. In an emergency, call 115 or go to the nearest emergency department.
+            </p>
+          </div>
+        </section>
+
+        <section class="pt-8 border-t border-[#E6DFF2]">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2A1B3D] mb-4">Frequently asked questions</h2>
+          <dl class="faq">
+            ${enFaqs.map(f => `<dt>${escapeHtml(f.q)}</dt>\n            <dd>${escapeHtml(f.a)}</dd>`).join('\n            ')}
+          </dl>
+        </section>
+
+        <div class="pt-6 border-t border-[#E6DFF2] text-sm text-slate-600">
+          <a href="https://antcare.vn/" class="text-[#6633B4] font-semibold hover:underline">Tiếng Việt</a>
+        </div>
+      </main>
+    </div>
+  `;
+
+  const enJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'LocalBusiness',
+        '@id': 'https://antcare.vn/en/hospital-escort-hanoi/#localbusiness',
+        name: 'ANTCARE',
+        url: 'https://antcare.vn/en/hospital-escort-hanoi/',
+        telephone: enHotlineIntl,
+        logo: 'https://antcare.vn/images/footer-logo.png',
+        areaServed: 'Hanoi, Vietnam',
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'customer service',
+          telephone: '+84968960048',
+          availableLanguage: ['English', 'Vietnamese'],
+          url: enWhatsappUrl
+        }
+      },
+      {
+        '@type': 'Service',
+        name: 'Hospital escort in Hanoi',
+        provider: { '@id': 'https://antcare.vn/en/hospital-escort-hanoi/#localbusiness' },
+        areaServed: 'Hanoi',
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'USD',
+          price: '50',
+          description: 'From US$50 for up to 3 hours, door-to-door pick-up within Hanoi included'
+        }
+      },
+      {
+        '@type': 'Service',
+        name: 'Patient care at hospital or at home in Hanoi',
+        provider: { '@id': 'https://antcare.vn/en/hospital-escort-hanoi/#localbusiness' },
+        areaServed: 'Hanoi'
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: enFaqs.map(f => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: f.a
+          }
+        }))
+      }
+    ]
+  };
+
+  writeStaticPage({
+    relativeUrl: '/en/hospital-escort-hanoi/',
+    title: 'Hospital Escort & Patient Care in Hanoi for Foreigners | ANTCARE',
+    description: 'English-speaking hospital escort in Hanoi from US$50 for 3 hours, with door-to-door pick-up. We register, translate and stay with you. Patient care at hospital or home.',
+    canonical: 'https://antcare.vn/en/hospital-escort-hanoi/',
+    ogImage: '/images/footer-logo.png',
+    h1Title: 'Hospital Escort & Patient Care in Hanoi for Foreigners',
+    bodyContent: enBodyContent,
+    jsonLd: enJsonLd,
+    priority: '0.9',
+    changefreq: 'weekly',
+    lang: 'en',
+    ogLocale: 'en_US',
+    extraHead: `  <link rel="alternate" hreflang="en" href="https://antcare.vn/en/hospital-escort-hanoi/" />\n  <link rel="alternate" hreflang="vi" href="https://antcare.vn/" />\n  <link rel="alternate" hreflang="x-default" href="https://antcare.vn/" />`,
+    xhtmlLinks: [
+      { hreflang: 'en', href: 'https://antcare.vn/en/hospital-escort-hanoi/' },
+      { hreflang: 'vi', href: 'https://antcare.vn/' }
+    ]
   });
 
   writeStaticPage({
@@ -1684,6 +1918,10 @@ export function runPrerender() {
   // ==========================================
   const staticRedirects = [
     {
+      source: '/en',
+      target: '/en/hospital-escort-hanoi/'
+    },
+    {
       source: '/ve-antcare',
       target: '/ve-chung-toi'
     },
@@ -2099,12 +2337,12 @@ export function runPrerender() {
   // 6. TỰ ĐỘNG SINH sitemap.xml
   // ==========================================
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${sitemapUrls.map(u => `  <url>
     <loc>${u.loc}</loc>
     <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.changefreq}</changefreq>
-    <priority>${u.priority}</priority>
+    <priority>${u.priority}</priority>${(u.xhtmlLinks && u.xhtmlLinks.length) ? '\n' + u.xhtmlLinks.map(x => `    <xhtml:link rel="alternate" hreflang="${x.hreflang}" href="${x.href}" />`).join('\n') : ''}
   </url>`).join('\n')}
 </urlset>`;
 
