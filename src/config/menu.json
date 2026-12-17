@@ -43,7 +43,7 @@
   },
   {
     "id": "products",
-    "path": "/#quan-lot-tham-hut",
+    "path": "/quan-lot-tham-hut",
     "i18nKey": "menu.products"
   },
   {

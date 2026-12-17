@@ -54,11 +54,11 @@ function App() {
     let metaDesc = document.querySelector('meta[name="description"]');
     if (cleanPath === '/') {
       document.title = isEnglish
-        ? "ANTCARE – Period Underwear & Light Incontinence Underwear"
-        : "ANTCARE – Quần kinh nguyệt & quần chống són tiểu";
+        ? "Elder Care Services at Home in Hanoi | ANTCARE — Kiến chăm tổ"
+        : "ANTCARE – Kiến chăm tổ | Chăm sóc người cao tuổi tại nhà Hà Nội";
       if (metaDesc) metaDesc.content = isEnglish
-        ? "ANTCARE – Functional underwear in Vietnam: washable period panties replacing disposable pads, light bladder leak underwear. Soft, reusable. Sign up for launch updates."
-        : "ANTCARE – đồ lót chức năng Việt Nam: quần kinh nguyệt thay băng vệ sinh, quần chống són tiểu nhẹ. Mềm, giặt được, dùng lại. Đăng ký nhận thông tin ra mắt.";
+        ? "ANTCARE provides home elder care services in Hanoi: medical hospital escort, vital signs monitoring, health assistants and daily support. Hotline: +84 969 032 360."
+        : "ANTCARE — Kiến chăm tổ cung cấp dịch vụ chăm sóc người cao tuổi tại Hà Nội: đưa đi khám bệnh, theo dõi sức khỏe tại nhà, trợ lý sức khỏe và hỗ trợ y tế. Hotline: 0969 032 360.";
     } else if (cleanPath === '/dich-vu' || cleanPath === '/cham-soc-nguoi-cao-tuoi' || cleanPath === '/giai-phap-cham-soc') {
       document.title = isEnglish
         ? "Elder Care Services at Home in Hanoi | ANTCARE — Kiến chăm tổ"
@@ -160,7 +160,7 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<Layout />}>
-        <Route index element={<Home />} />
+        <Route index element={<LandingPage />} />
         <Route path="dich-vu" element={<LandingPage />} />
         <Route path="cham-soc-nguoi-cao-tuoi" element={<LandingPage />} />
         <Route path="giai-phap-cham-soc" element={<LandingPage />} />
@@ -323,11 +323,11 @@ function App() {
         <Route path="kham-benh-vien-dai-hoc-y-ha-noi" element={<Navigate to="/news/kinh-nghiem-di-kham-benh-vien-dai-hoc-y-ha-noi" replace />} />
         <Route path="kien-thuc/kham-benh-vien-dai-hoc-y-ha-noi" element={<Navigate to="/news/kinh-nghiem-di-kham-benh-vien-dai-hoc-y-ha-noi" replace />} />
         
-        <Route path="quan-lot-tham-hut" element={<Navigate to="/" replace />} />
-        <Route path="quan-lot-tham-hut-nguyet-san-son-tieu" element={<Navigate to="/" replace />} />
-        <Route path="quan-lot-nguyet-san-son-tieu" element={<Navigate to="/" replace />} />
-        <Route path="quan-lot-son-tieu" element={<Navigate to="/" replace />} />
-        <Route path="quan-lot-nguyet-san" element={<Navigate to="/" replace />} />
+        <Route path="quan-lot-tham-hut" element={<Home />} />
+        <Route path="quan-lot-tham-hut-nguyet-san-son-tieu" element={<Navigate to="/quan-lot-tham-hut" replace />} />
+        <Route path="quan-lot-nguyet-san-son-tieu" element={<Navigate to="/quan-lot-tham-hut" replace />} />
+        <Route path="quan-lot-son-tieu" element={<Navigate to="/quan-lot-tham-hut" replace />} />
+        <Route path="quan-lot-nguyet-san" element={<Navigate to="/quan-lot-tham-hut" replace />} />
         <Route path="quan-chong-son-tieu" element={<Navigate to="/quan-lot-tham-hut" replace />} />
         <Route path="san-pham/quan-lot-tham-hut" element={<Navigate to="/quan-lot-tham-hut" replace />} />
         

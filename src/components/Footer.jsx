@@ -31,11 +31,11 @@ const Footer = () => {
         <div className="space-y-3">
           <h4 className="font-bold text-sm sm:text-base text-white tracking-wide">{isEn ? 'Functional Underwear' : 'Đồ lót chức năng'}</h4>
           <ul className="space-y-2 text-xs sm:text-sm text-white/75">
-            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/#quan-kinh-nguyet">{isEn ? 'Period Underwear' : 'Quần kinh nguyệt'}</a></li>
-            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/#quan-chong-son-tieu">{isEn ? 'Incontinence Panties' : 'Quần chống són tiểu'}</a></li>
+            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/quan-lot-tham-hut#quan-kinh-nguyet">{isEn ? 'Period Underwear' : 'Quần kinh nguyệt'}</a></li>
+            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/quan-lot-tham-hut#quan-chong-son-tieu">{isEn ? 'Incontinence Panties' : 'Quần chống són tiểu'}</a></li>
             <li><Link className="md:hover:text-earth-orange-bright transition-colors" to="/kinh-nguyet">{isEn ? 'Menstrual Handbook' : 'Cẩm nang kinh nguyệt'}</Link></li>
             <li><Link className="md:hover:text-earth-orange-bright transition-colors" to="/son-tieu">{isEn ? 'Incontinence Handbook' : 'Cẩm nang són tiểu'}</Link></li>
-            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/#dang-ky">{isEn ? 'Launch Pre-order' : 'Nhận thông tin ra mắt'}</a></li>
+            <li><a className="md:hover:text-earth-orange-bright transition-colors" href="/quan-lot-tham-hut#dang-ky">{isEn ? 'Launch Pre-order' : 'Nhận thông tin ra mắt'}</a></li>
           </ul>
         </div>
 

@@ -441,15 +441,15 @@ export function runPrerender() {
   `;
 
   writeStaticPage({
-    relativeUrl: '/',
+    relativeUrl: '/quan-lot-tham-hut',
     title: homeTitle,
     description: homeDesc,
-    canonical: 'https://antcare.vn/',
+    canonical: 'https://antcare.vn/quan-lot-tham-hut',
     ogImage: '/images/footer-logo.png',
     h1Title: 'ANTCARE – Đồ lót chức năng cho phụ nữ: quần kinh nguyệt và quần chống són tiểu',
     bodyContent: homeBody,
     jsonLd: homeJsonLd,
-    priority: '1.0',
+    priority: '0.9',
     changefreq: 'daily'
   });
 
@@ -1243,6 +1243,19 @@ export function runPrerender() {
       </section>
     </main>
 `;
+
+  writeStaticPage({
+    relativeUrl: '/',
+    title: serviceMainTitle,
+    description: serviceMainDesc,
+    canonical: 'https://antcare.vn/',
+    ogImage: '/images/footer-logo.png',
+    h1Title: 'Dịch vụ chăm sóc người cao tuổi tại Hà Nội | ANTCARE — Kiến chăm tổ',
+    bodyContent: serviceBodyContent,
+    jsonLd: serviceMainJsonLd,
+    priority: '1.0',
+    changefreq: 'daily'
+  });
 
   writeStaticPage({
     relativeUrl: '/dich-vu',
