@@ -163,6 +163,7 @@ function App() {
       <Route path="/" element={<Layout />}>
         <Route index element={<LandingPage />} />
         <Route path="en/hospital-escort-hanoi" element={<EnglishLanding />} />
+        <Route path="en/guides/:id" element={<NewsDetail />} />
         <Route path="en" element={<Navigate to="/en/hospital-escort-hanoi/" replace />} />
         <Route path="dich-vu" element={<LandingPage />} />
         <Route path="cham-soc-nguoi-cao-tuoi" element={<LandingPage />} />

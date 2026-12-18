@@ -303,6 +303,28 @@ const EnglishLanding = () => {
           </div>
         </section>
 
+        {/* Helpful Guides */}
+        <section className="pt-8 border-t border-[#E6DFF2]">
+          <div className="mb-5">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#FD711A]">Helpful Guides</span>
+            <h2 className="text-2xl font-extrabold text-[#2A1B3D] mt-1">Healthcare guides for foreigners in Hanoi</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="/en/guides/how-to-see-a-doctor-in-hanoi-as-a-foreigner/" className="block bg-white border border-[#E6DFF2] hover:border-[#6633B4] rounded-2xl p-5 transition-colors">
+              <h3 className="font-bold text-[#6633B4] text-base mb-2">How to See a Doctor in Hanoi as a Foreigner (2026)</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">Which hospital to choose, visit steps, 2026 costs, insurance and emergencies.</p>
+            </a>
+            <a href="/en/guides/hospital-stay-and-patient-care-in-vietnam-for-foreigners/" className="block bg-white border border-[#E6DFF2] hover:border-[#6633B4] rounded-2xl p-5 transition-colors">
+              <h3 className="font-bold text-[#6633B4] text-base mb-2">Hospital Stay &amp; Patient Care in Vietnam</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">What to expect in public vs private hospitals, hiring a caregiver and 2026 costs.</p>
+            </a>
+            <a href="/en/guides/hospital-escort-and-medical-interpreter-in-hanoi/" className="block bg-white border border-[#E6DFF2] hover:border-[#6633B4] rounded-2xl p-5 transition-colors">
+              <h3 className="font-bold text-[#6633B4] text-base mb-2">Hospital Escort &amp; Medical Interpreter in Hanoi</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">What an escort does, when you need one, pricing and how to book.</p>
+            </a>
+          </div>
+        </section>
+
         {/* FAQ */}
         <section className="pt-8 border-t border-[#E6DFF2]">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2A1B3D] mb-4">Frequently asked questions</h2>

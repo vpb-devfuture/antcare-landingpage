@@ -1841,6 +1841,26 @@ export function runPrerender() {
       </div>
     `;
 
+    if (article.group === 'en-guides') {
+      const enGuideUrl = `${DOMAIN}/en/guides/${slug}/`;
+      writeStaticPage({
+        relativeUrl: `/en/guides/${slug}/`,
+        title: fullTitle,
+        description: safeDesc,
+        canonical: enGuideUrl,
+        ogImage: imgUrl,
+        h1Title: cleanTitle,
+        bodyContent: articleBody,
+        jsonLd: articleJsonLd,
+        priority: '0.8',
+        changefreq: 'weekly',
+        lastmod: dateMod,
+        lang: 'en',
+        ogLocale: 'en_US',
+        extraHead: `  <link rel="alternate" hreflang="en" href="${enGuideUrl}" />`
+      });
+    }
+
     writeStaticPage({
       relativeUrl: `/news/${slug}`,
       title: fullTitle,
