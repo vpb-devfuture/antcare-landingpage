@@ -10,7 +10,7 @@ const HOTLINE_INTL = '+84' + HOTLINE_TEL.replace(/^0/, '');
 const FAQS = [
   {
     q: 'How much does a hospital escort cost in Hanoi?',
-    a: 'Hospital escort with ANTCARE starts from US$50 for up to 3 hours, including door-to-door pick-up and drop-off within Hanoi. Hospital fees, tests and medicine are paid separately at actual cost. Longer visits are priced on request.'
+    a: 'Hospital escort with ANTCARE starts from US$50 for up to 5 hours, including door-to-door pick-up and drop-off within Hanoi. Hospital fees, tests and medicine are paid separately at actual cost. Longer visits are priced on request.'
   },
   {
     q: 'Do you pick me up from my hotel?',
@@ -46,7 +46,7 @@ const EnglishLanding = () => {
 
     const pageTitle = 'Hospital Escort & Patient Care in Hanoi for Foreigners | ANTCARE';
     const pageDesc =
-      'English-speaking hospital escort in Hanoi from US$50 for 3 hours, with door-to-door pick-up. We register, translate and stay with you. Patient care at hospital or home.';
+      'English-speaking hospital escort in Hanoi from US$50 for 5 hours, with door-to-door pick-up. We register, translate and stay with you. Patient care at hospital or home.';
     const pageUrl = 'https://antcare.vn/en/hospital-escort-hanoi/';
 
     document.title = pageTitle;
@@ -117,7 +117,7 @@ const EnglishLanding = () => {
             '@type': 'Offer',
             priceCurrency: 'USD',
             price: '50',
-            description: 'From US$50 for up to 3 hours, door-to-door pick-up within Hanoi included'
+            description: 'From US$50 for up to 5 hours, door-to-door pick-up within Hanoi included'
           }
         },
         {
@@ -169,7 +169,7 @@ const EnglishLanding = () => {
 
           <div className="bg-white/95 backdrop-blur-xs border border-[#E6DFF2] border-l-4 border-l-[#6633B4] rounded-2xl p-6 sm:p-7 shadow-sm mb-7">
             <p className="font-semibold text-[#1f1a2b] leading-relaxed text-base sm:text-lg">
-              ANTCARE helps foreigners in Hanoi get through a hospital visit without the language barrier. Our companion picks you up at your door anywhere in Hanoi, books and registers your visit, translates between you and the doctor, guides you through tests and payment, and takes you back home. Hospital escort starts from US$50 for up to 3 hours. We also provide patient care at the hospital or at home (price on request).
+              ANTCARE helps foreigners in Hanoi get through a hospital visit without the language barrier. Our companion picks you up at your door anywhere in Hanoi, books and registers your visit, translates between you and the doctor, guides you through tests and payment, and takes you back home. Hospital escort starts from US$50 for up to 5 hours. We also provide patient care at the hospital or at home (price on request).
             </p>
           </div>
 
@@ -210,11 +210,11 @@ const EnglishLanding = () => {
                   <span className="material-symbols-outlined text-[24px]">local_hospital</span>
                 </div>
                 <span className="px-3 py-1 rounded-full bg-[#F6F1FC] text-[#6633B4] text-xs font-bold">
-                  From US$50 / 3 hours
+                  From US$50 / 5 hours
                 </span>
               </div>
               <h3 className="text-xl font-bold text-[#1f1a2b] mb-4">
-                1. Hospital escort — from US$50 / 3 hours
+                1. Hospital escort — from US$50 / 5 hours
               </h3>
               <ul className="space-y-2.5 text-slate-700 text-sm sm:text-base leading-relaxed">
                 <li className="flex items-start gap-2.5"><span className="text-[#6633B4] font-bold">✓</span><span>Door-to-door pick-up and drop-off anywhere in Hanoi</span></li>
