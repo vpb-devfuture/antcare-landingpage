@@ -1,54 +1,40 @@
 {
   "enabled": true,
   "mode": "shipping",
-  "badge": "GIAO HÀNG TOÀN QUỐC",
-  "badgeEn": "NATIONWIDE SHIPPING",
-  "ctaText": "Đăng ký nhận thông tin",
-  "ctaTextEn": "Get Launch Info",
-  "ctaLink": "/quan-lot-tham-hut#dang-ky",
-  "speedSeconds": 64,
+  "badge": "HAPPY NEW YEAR 2027",
+  "badgeEn": "HAPPY NEW YEAR 2027",
+  "ctaText": "Xem tin tức & cẩm nang",
+  "ctaTextEn": "Read News & Guides",
+  "ctaLink": "/news",
+  "speedSeconds": 56,
   "shippingItems": [
     {
-      "icon": "🚚",
-      "tag": "Giao hàng toàn quốc",
-      "tagEn": "Nationwide Delivery",
-      "text": "Nhận hàng tận nơi 63 tỉnh thành • Kiểm tra hàng trước khi thanh toán",
-      "textEn": "Fast doorstep delivery across Vietnam • Check goods before payment (COD)"
+      "icon": "🎉",
+      "tag": "Chúc Mừng Năm Mới 2027",
+      "tagEn": "Happy New Year 2027",
+      "text": "ANTCARE – Kiến chăm tổ kính chúc gia đình bạn một năm mới An Khang, Hạnh Phúc & Bình An",
+      "textEn": "ANTCARE wishes you and your family a joyful, healthy and prosperous 2027"
     },
     {
-      "icon": "📦",
-      "tag": "Đóng gói kín đáo",
-      "tagEn": "Discreet Packaging",
-      "text": "Che tên sản phẩm 100% trên bưu phẩm • Tuyệt đối riêng tư, tế nhị",
-      "textEn": "100% confidential parcel with zero product labels on packaging"
+      "icon": "🩺",
+      "tag": "Đồng hành sức khỏe 2027",
+      "tagEn": "2027 Healthcare",
+      "text": "Chăm sóc sức khỏe người cao tuổi tại nhà & đồng hành đi khám tại Hà Nội",
+      "textEn": "In-home elder care & medical escort services in Hanoi"
     },
     {
-      "icon": "🎁",
-      "tag": "Miễn phí vận chuyển",
-      "tagEn": "Free Shipping",
-      "text": "Freeship toàn quốc cho đơn hàng từ 2 chiếc",
-      "textEn": "Free nationwide shipping on orders of 2+ items"
+      "icon": "📰",
+      "tag": "Cẩm nang y tế 2027",
+      "tagEn": "Health Guides 2027",
+      "text": "Cập nhật kiến thức chăm sóc người cao tuổi, đi khám bệnh và sức khỏe phụ nữ",
+      "textEn": "Updated guides on elder care, hospital visits and women's health"
     },
     {
-      "icon": "🔄",
-      "tag": "Đổi size miễn phí",
-      "tagEn": "Free Size Exchange",
-      "text": "Hỗ trợ đổi size tận nhà trong 7 ngày nếu mặc chưa vừa vặn",
-      "textEn": "Easy size exchange within 7 days for the perfect fit"
-    },
-    {
-      "icon": "🛡️",
-      "tag": "Cam kết an toàn",
-      "tagEn": "Certified Quality",
-      "text": "Lõi 4 lớp kháng khuẩn 99% • Giặt tái sử dụng hơn 100 lần • Không chứa PFAS",
-      "textEn": "99% antibacterial 4-layer core • Washable 100+ times • 100% PFAS-free"
-    },
-    {
-      "icon": "💬",
-      "tag": "Tư vấn riêng tư 24/7",
-      "tagEn": "24/7 Private Support",
-      "text": "Chuyên viên tận tâm hỗ trợ qua Hotline / Zalo 0969 032 360",
-      "textEn": "Confidential consultation via Hotline / Zalo (+84) 969 032 360"
+      "icon": "📞",
+      "tag": "Hỗ trợ 24/7",
+      "tagEn": "24/7 Support",
+      "text": "Tư vấn tận tâm qua Hotline / Zalo 0969 032 360",
+      "textEn": "Dedicated consultation via Hotline / Zalo (+84) 969 032 360"
     }
   ]
 }

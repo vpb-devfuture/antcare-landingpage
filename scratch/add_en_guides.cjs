@@ -93,3 +93,4 @@ guidesConfig.forEach(cfg => {
 fs.writeFileSync(newsEnPath, JSON.stringify(newsEn, null, 2), 'utf8');
 fs.writeFileSync(newsPath, JSON.stringify(news, null, 2), 'utf8');
 console.log('Successfully added 3 English guides (IDs 370, 371, 372) to news.en.json and news.json!');
+

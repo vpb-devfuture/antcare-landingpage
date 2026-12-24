@@ -322,6 +322,18 @@ const EnglishLanding = () => {
               <h3 className="font-bold text-[#6633B4] text-base mb-2">Hospital Escort &amp; Medical Interpreter in Hanoi</h3>
               <p className="text-xs text-slate-600 leading-relaxed">What an escort does, when you need one, pricing and how to book.</p>
             </a>
+            <a href="/en/guides/hospitals-and-clinics-in-hanoi-for-foreigners/" className="block bg-white border border-[#E6DFF2] hover:border-[#6633B4] rounded-2xl p-5 transition-colors">
+              <h3 className="font-bold text-[#6633B4] text-base mb-2">Hospitals &amp; Clinics in Hanoi (2026 Directory)</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">Addresses, phone numbers, English support and which hospital to choose.</p>
+            </a>
+            <a href="/en/guides/medical-emergency-in-hanoi-for-foreigners/" className="block bg-white border border-[#E6DFF2] hover:border-[#6633B4] rounded-2xl p-5 transition-colors">
+              <h3 className="font-bold text-[#6633B4] text-base mb-2">Medical Emergency in Hanoi: What to Know</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">Calling 115, Vietnamese phrases, 24/7 ERs, deposits and insurance notice.</p>
+            </a>
+            <a href="/en/guides/health-insurance-and-medical-costs-in-vietnam-for-foreigners/" className="block bg-white border border-[#E6DFF2] hover:border-[#6633B4] rounded-2xl p-5 transition-colors">
+              <h3 className="font-bold text-[#6633B4] text-base mb-2">Health Insurance &amp; Medical Bills in Vietnam</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">Compulsory cover, travel &amp; expat plans, direct billing and red invoices.</p>
+            </a>
           </div>
         </section>
 
