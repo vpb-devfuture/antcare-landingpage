@@ -216,7 +216,7 @@ const LandingPage = () => {
         {/* Desktop Background Image (Hidden on Mobile) */}
         <img 
           src="/images/hero-bg.jpg" 
-          alt="ANTCARE – Nhẹ nhàng mỗi ngày, an tâm mọi lúc" 
+          alt="ANTCARE – Đồng hành cùng gia đình bạn mỗi ngày" 
           className="hidden sm:block absolute inset-0 w-full h-full object-cover object-center z-0 pointer-events-none" 
         />
 
@@ -241,7 +241,7 @@ const LandingPage = () => {
                 className="w-[155px] sm:w-[175px] h-auto object-contain drop-shadow-xs mx-auto mb-1.5" 
               />
               <p className="font-semibold text-slate-600 text-[15.5px] tracking-tight text-center mb-4">
-                {tr("Nhẹ nhàng mỗi ngày, an tâm mọi lúc", "Gentle every day, peaceful at all times")}
+                {tr("Đồng hành cùng gia đình bạn mỗi ngày", "Gentle every day, peaceful at all times")}
               </p>
 
               {/* Mobile Buttons */}
@@ -271,7 +271,7 @@ const LandingPage = () => {
             <div className="flex flex-col items-center justify-center gap-1 mb-5 text-center w-full">
               <img src="/images/hero-logo-text.png" alt="ANTCARE – Kiến chăm tổ – Chăm sóc người cao tuổi tại Hà Nội" className="w-[200px] md:w-[245px] lg:w-[270px] h-auto object-contain drop-shadow-sm mx-auto my-1" />
               <h1 className="font-semibold text-slate-500 text-[21px] md:text-[24px] lg:text-[26px] tracking-tight whitespace-nowrap text-center mt-1 w-full">
-                {tr("Nhẹ nhàng mỗi ngày, an tâm mọi lúc", "Gentle every day, peaceful at all times")}
+                {tr("Đồng hành cùng gia đình bạn mỗi ngày", "Gentle every day, peaceful at all times")}
               </h1>
             </div>
 
@@ -303,16 +303,16 @@ const LandingPage = () => {
 <div className="bg-white p-6 rounded-2xl shadow-md border-b-4 border-primary flex flex-col gap-2">
 <div className="flex items-center gap-3 mb-1">
 <span className="material-symbols-outlined text-3xl text-primary">home_health</span>
-<h3 className="font-headline-md font-bold text-base md:text-lg">{tr("Tại Nhà & Bệnh viện", "At Home & Hospital")}</h3>
+<h3 className="font-headline-md font-bold text-base md:text-lg">{tr("Đồng hành trải nghiệm", "At Home & Hospital")}</h3>
 </div>
-<p className="text-sm text-on-surface-variant leading-relaxed">{tr("Đồng hành liên tục dù người thân của bạn đang nghỉ ngơi tại nhà hay đang điều trị tại cơ sở y tế.", "Continuous companionship whether your loved one is resting at home or receiving medical care.")}</p>
+<p className="text-sm text-on-surface-variant leading-relaxed">{tr("Dịch vụ đồng hành trải nghiệm đầu tiên có mặt tại Việt Nam", "Continuous companionship whether your loved one is resting at home or receiving medical care.")}</p>
 </div>
 <div className="bg-white p-6 rounded-2xl shadow-md border-b-4 border-earth-orange-bright flex flex-col gap-2">
 <div className="flex items-center gap-3 mb-1">
 <span className="material-symbols-outlined text-3xl text-primary">schedule</span>
 <h3 className="font-headline-md font-bold text-base md:text-lg">{tr("Đồng hành 24/7", "24/7 Companionship")}</h3>
 </div>
-<p className="text-sm text-on-surface-variant leading-relaxed">{tr("Đồng hành quan sát sức khỏe ba mẹ, kết nối cùng công nghệ để gia đình luôn yên tâm và tin tưởng.", "Observing parents' health, powered by technology so families always feel confident and peaceful.")}</p>
+<p className="text-sm text-on-surface-variant leading-relaxed">{tr("Đồng hành chăm sóc, trải nghiệm cùng người thân để bạn luôn an tâm về gia đình", "Observing parents' health, powered by technology so families always feel confident and peaceful.")}</p>
 </div>
 </div>
 </div>
@@ -373,6 +373,33 @@ const LandingPage = () => {
 </section>
 {/*  3. Expert Section (Góc nhìn Chuyên gia)  */}
 
+{/*  3.2. 3 Trụ Dịch vụ Đồng hành  */}
+<section className="py-10 md:py-14 bg-white" id="dich-vu-dong-hanh">
+  <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 space-y-6 md:space-y-8">
+    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
+      <img
+        src="/images/dong-hanh-kham-benh-banner.jpg"
+        alt="Đồng hành Khám bệnh – Hỗ trợ đặt khám trước, đưa đi khám tại viện, hỗ trợ đưa đón"
+        className="w-full h-auto object-cover"
+      />
+    </div>
+    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
+      <img
+        src="/images/dong-hanh-trai-nghiem-banner.jpg"
+        alt="Đồng hành Trải nghiệm – Workshop thủ công, vận động, công nghệ hàng tháng cho cha mẹ vui khỏe"
+        className="w-full h-auto object-cover"
+      />
+    </div>
+    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
+      <img
+        src="/images/dong-hanh-cham-benh-banner.jpg"
+        alt="Đồng hành Chăm bệnh – Linh hoạt đăng ký dịch vụ theo giờ, theo ca, an tâm gia đình"
+        className="w-full h-auto object-cover"
+      />
+    </div>
+  </div>
+</section>
+
 {/*  3.5. Why Antcare Section (Tại sao chọn Antcare ?)  */}
 <section className="py-10 md:py-16 bg-[#F9F6F3] relative overflow-hidden" id="tai-sao-la-antcare">
   <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
@@ -380,7 +407,7 @@ const LandingPage = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         
         {/* Left Column: Title, Quote, and 100% Vector Crisp Comparison Table */}
-        <div className="lg:col-span-7 flex flex-col justify-center">
+        <div className="lg:col-span-12 flex flex-col justify-center">
           {/* Title & Sparkle Heart Icon */}
           <div className="flex items-center gap-2.5 mb-2">
             <h2 className="font-bold text-[#32133B] text-2xl sm:text-3xl md:text-[34px] tracking-tight">
@@ -410,73 +437,106 @@ const LandingPage = () => {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[540px]">
                 <thead>
-                  <tr className="border-b border-slate-200">
-                    <th className="pb-2.5 text-xs sm:text-sm font-bold text-red-600 w-[54%] px-2">{tr("Với 60 phút/ buổi đồng hành cùng ông bà, Kiến sẽ hỗ trợ:", "With 60 mins/session accompanying grandparents, ANT will support:")}</th>
-                    <th className="pb-2.5 text-center text-xs sm:text-sm font-extrabold text-[#68259E] uppercase tracking-wider w-[23%] px-3">
-                      <span className="px-3 py-1 bg-[#68259E]/10 rounded-full inline-block">ANTCARE</span>
+                  <tr className="border-b-2 border-purple-100">
+                    <th className="pb-3 text-xs sm:text-sm font-bold text-[#2D1B4E] w-[56%] px-3">
+                      {tr("Khi đồng hành cùng bạn và người thân, Kiến sẽ:", "When accompanying you and your loved ones, ANT will:")}
                     </th>
-                    <th className="pb-2.5 text-center text-xs sm:text-sm font-bold text-slate-500 w-[23%] px-3">
-                      {tr("Bên khác", "Others")}
+                    <th className="pb-3 text-center text-xs sm:text-sm font-extrabold text-[#68259E] uppercase tracking-wider w-[20%] px-2">
+                      <span className="px-3.5 py-1 bg-[#68259E]/10 rounded-full inline-block">ANTCARE</span>
+                    </th>
+                    <th className="pb-3 text-center text-[11px] sm:text-xs font-semibold text-slate-500 w-[24%] px-2 leading-tight">
+                      {tr("Giúp việc / trông người theo giờ thông thường", "Regular hourly helper / caregiver")}
                     </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-100">
-                  {activePageData?.whyAntcare?.comparison?.map((row) => (
-                    <tr key={row.id} className="hover:bg-purple-50/40 transition-colors">
-                      <td className="py-1.5 sm:py-2 px-2 flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-700">
-                        <span className="material-symbols-outlined text-[#68259E] text-[16px] sm:text-[18px] shrink-0">
-                          {row.icon}
-                        </span>
-                        <span className="leading-snug">
-                          {row.feature}
-                          {(row.id === 6 || row.id === 9 || row.feature?.includes("Đưa đón khám bệnh") || row.feature?.includes("Dọn dẹp và hỗ trợ")) && (
-                            <span className="text-slate-400 font-normal ml-0.5 select-none">*</span>
+                <tbody className="divide-y divide-slate-100 text-xs sm:text-sm">
+                  {[
+                    {
+                      group: "🏥 ĐỒNG HÀNH KHÁM BỆNH",
+                      rows: [
+                        { icon: "📅", text: "Đặt lịch khám hộ online, nhắc giấy tờ cần mang", other: "dash" },
+                        { icon: "🚗", text: "Đón tận nhà, đi cùng suốt buổi khám, định vị an toàn trên đường đi", other: "dash" },
+                        { icon: "📋", text: "Lấy số, làm thủ tục, bảo hiểm, thanh toán, dẫn đi xét nghiệm tại viện", other: "dash" },
+                        { icon: "📝", text: "Ghi lại lời dặn của bác sĩ, gửi báo cáo cho gia đình qua Zalo", other: "dash" },
+                      ],
+                    },
+                    {
+                      group: "🤝 ĐỒNG HÀNH CHĂM BỆNH",
+                      rows: [
+                        { icon: "🛏️", text: "Ở bên người bệnh theo ca tại viện hoặc tại nhà: ăn uống, vệ sinh, đi lại", other: "check" },
+                        { icon: "💊", text: "Nhắc uống thuốc theo đơn, báo điều dưỡng khi có bất thường", other: "Tùy người" },
+                        { icon: "🩺", text: "Kiến có nền tảng điều dưỡng, chăm sóc người cao tuổi, chứng chỉ sơ cứu", other: "Tùy người" },
+                        { icon: "🛡️", text: "Hồ sơ Kiến được xác minh và lưu trên hệ thống ANTCARE", other: "dash" },
+                        { icon: "🗂️", text: "Lưu nhật ký từng ca (giờ đến, giờ về, việc đã làm) và gửi gia đình", other: "dash" },
+                      ],
+                    },
+                    {
+                      group: "🌸 ĐỒNG HÀNH TRẢI NGHIỆM",
+                      sub: "dành cho ông bà",
+                      rows: [
+                        { icon: "📱", text: "Workshop Công nghệ: Học dùng điện thoại, laptop, an toàn không gian mạng, phòng tránh cuộc gọi lừa đảo", other: "dash" },
+                        { icon: "🧘", text: "Workshop vận động: Bài tập cân bằng chống ngã, Bài tập nâng cơ, khỏe chân", other: "dash" },
+                        { icon: "🎨", text: "Workshop thủ công truyền thống: hoa giấy, gói bánh, đồ handmade tặng con cháu", other: "dash" },
+                        { icon: "💬", text: "Trò chuyện cùng ông bà, gửi ảnh và cảm nhận cho gia đình sau mỗi buổi", other: "Tùy người" },
+                      ],
+                    },
+                    {
+                      group: "💜 CHO MỌI DỊCH VỤ",
+                      rows: [
+                        { icon: "🌐", text: "Giá minh bạch, đặt và thanh toán từ xa, kể cả từ nước ngoài", other: "Tùy nơi" },
+                      ],
+                    },
+                  ].map((section) => (
+                    <React.Fragment key={section.group}>
+                      <tr className="bg-[#f6f1fc]">
+                        <td colSpan={3} className="py-2 px-3 font-extrabold text-[#68259E] text-xs sm:text-sm tracking-wide">
+                          {section.group}
+                          {section.sub && (
+                            <span className="ml-2 text-[11px] font-bold text-[#FD711A] lowercase">
+                              {section.sub}
+                            </span>
                           )}
-                        </span>
-                      </td>
-                      <td className="py-1.5 sm:py-2 text-center font-bold text-sm sm:text-base px-3">
-                        {row.antcare ? (
-                          <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 inline-flex items-center justify-center text-xs font-bold">✓</span>
-                        ) : (
-                          <span className="w-6 h-6 rounded-full bg-red-100 text-red-500 inline-flex items-center justify-center text-xs font-bold">✕</span>
-                        )}
-                      </td>
-                      <td className="py-1.5 sm:py-2 text-center font-bold text-sm sm:text-base px-3">
-                        {row.others ? (
-                          <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 inline-flex items-center justify-center text-xs font-bold">✓</span>
-                        ) : (
-                          <span className="w-6 h-6 rounded-full bg-red-100 text-red-500 inline-flex items-center justify-center text-xs font-bold">✕</span>
-                        )}
-                      </td>
-                    </tr>
+                        </td>
+                      </tr>
+                      {section.rows.map((r, idx) => (
+                        <tr key={idx} className="hover:bg-purple-50/40 transition-colors">
+                          <td className="py-2 px-3 flex items-start gap-2.5 font-medium text-slate-700">
+                            <span className="text-base leading-none mt-0.5 shrink-0">{r.icon}</span>
+                            <span className="leading-snug">{r.text}</span>
+                          </td>
+                          <td className="py-2 text-center px-2">
+                            <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 inline-flex items-center justify-center text-xs font-bold">✓</span>
+                          </td>
+                          <td className="py-2 text-center px-2">
+                            {r.other === "check" ? (
+                              <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 inline-flex items-center justify-center text-xs font-bold">✓</span>
+                            ) : r.other === "dash" ? (
+                              <span className="w-6 h-6 rounded-full bg-slate-100 text-slate-400 inline-flex items-center justify-center text-xs font-bold">–</span>
+                            ) : (
+                              <span className="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[11px] font-semibold whitespace-nowrap">
+                                {r.other}
+                              </span>
+                            )}
+                          </td>
+                        </tr>
+                      ))}
+                    </React.Fragment>
                   ))}
                 </tbody>
               </table>
+              <p className="text-[11px] sm:text-xs text-slate-500 mt-3 px-2 leading-relaxed">
+                ✓ có trong dịch vụ · – thường không bao gồm · &ldquo;Tùy người/Tùy nơi&rdquo;: phụ thuộc người được thuê hoặc đơn vị cung cấp. So sánh với dịch vụ giúp việc, trông người theo giờ phổ biến; một số đơn vị có thể cung cấp dịch vụ tương tự. ANTCARE là hỗ trợ phi y tế, không thực hiện thủ thuật y tế.
+              </p>
             </div>
           </div>
         </div>
-
-        {/* Right Column: High-Res Original Photo + Footer Note */}
-        <div className="lg:col-span-5 flex flex-col items-center lg:items-end justify-center">
-          <div className="relative w-full max-w-[460px] lg:max-w-none rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border-2 border-white">
-            <img
-              src="/images/why-antcare.jpg"
-              alt="Chăm sóc sức khỏe người cao tuổi Antcare"
-              className="w-full h-auto max-h-[520px] lg:max-h-[580px] object-cover object-center"
-            />
-          </div>
-          <p className="text-[11px] sm:text-xs text-slate-500 italic text-right w-full mt-2.5 px-1 font-normal leading-normal">
-            {tr("* Dịch vụ mua riêng theo gói Đồng hành khám bệnh và An tâm nhà cửa.", "* Services purchased separately under Medical Companionship and Peace of Mind at Home packages.")}
-          </p>
-        </div>
-
       </div>
     </div>
   </div>
-</section>
+  </section>
 
 {/*  4. Services Grid Section (Giải pháp chăm sóc sức khỏe toàn diện)  */}
-<section className="py-8 md:py-12 scroll-mt-20" id="giai-phap-cham-soc">
+<section className="hidden py-8 md:py-12 scroll-mt-20" id="giai-phap-cham-soc">
   <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
     <div className="flex flex-col items-center text-center mb-8 gap-1">
       <div className="max-w-3xl reveal">
@@ -531,7 +591,7 @@ const LandingPage = () => {
 
 
 {/*  6. Pricing Packages (Gói Chăm sóc Linh hoạt)  */}
-<section className="bg-plum-deep py-8 md:py-12 text-white scroll-mt-20" id="goi-cham-soc-linh-hoat">
+<section className="hidden bg-plum-deep py-8 md:py-12 text-white scroll-mt-20" id="goi-cham-soc-linh-hoat">
   <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
     <div className="text-center mb-6 reveal">
       <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-white">{tr("Gói Chăm sóc Linh hoạt", "Flexible Care Packages")}</h2>

@@ -5,34 +5,24 @@
     "i18nKey": "menu.services",
     "children": [
       {
-        "id": "service_escort",
-        "path": "/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi",
-        "i18nKey": "menu.service_escort"
-      },
-      {
-        "id": "service_packages",
-        "path": "/dich-vu#dich-vu",
-        "i18nKey": "menu.service_packages"
-      },
-      {
         "id": "service_why_antcare",
         "path": "/dich-vu#tai-sao-la-antcare",
         "i18nKey": "menu.service_why_antcare"
       },
       {
-        "id": "service_tracking",
-        "path": "/dich-vu#giai-phap-cham-soc",
-        "i18nKey": "menu.service_tracking"
+        "id": "service_escort",
+        "path": "/dich-vu/dua-nguoi-cao-tuoi-di-kham-ha-noi",
+        "i18nKey": "menu.service_escort"
       },
       {
-        "id": "service_education",
-        "path": "/dich-vu#giai-phap-cham-soc",
-        "i18nKey": "menu.service_education"
+        "id": "service_experience",
+        "path": "/dich-vu#dich-vu-dong-hanh",
+        "i18nKey": "menu.service_experience"
       },
       {
-        "id": "service_maid",
-        "path": "/dich-vu#giai-phap-cham-soc",
-        "i18nKey": "menu.service_maid"
+        "id": "service_care",
+        "path": "/dich-vu#dich-vu-dong-hanh",
+        "i18nKey": "menu.service_care"
       },
       {
         "id": "service_process",

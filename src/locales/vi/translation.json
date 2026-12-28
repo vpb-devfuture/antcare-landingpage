@@ -1,14 +1,14 @@
 {
   "menu": {
-    "services": "Dịch vụ Chăm sóc sức khỏe",
+    "services": "Dịch vụ Đồng hành",
     "service_packages": "Gói Dịch vụ & Bảng giá",
-    "service_escort": "Đưa người cao tuổi đi khám",
+    "service_escort": "Đồng hành khám bệnh",
     "service_tracking": "Trợ lý sức khỏe",
     "service_transport": "Đồng hành khám bệnh",
     "service_education": "An tâm nhà cửa",
     "service_maid": "Dịch vụ chăm sóc y tế",
-    "service_process": "Quy trình hoạt động của ANT",
-    "service_why_antcare": "Tại sao chọn ANTCARE - Kiến chăm tổ",
+    "service_process": "Quy trình hoạt động của Antcare",
+    "service_why_antcare": "Tại sao chọn Antcare?",
     "en_landing": "For Foreigners (EN)",
     "products": "Quần lót thấm hút",
     "product_underwear": "Quần lót thấm hút (Kinh nguyệt & Són tiểu)",
@@ -32,7 +32,9 @@
     "handbook_period": "Kinh nguyệt",
     "handbook_incontinence": "Són tiểu",
     "elderly_care": "Câu chuyện khởi nguồn",
-    "preorder": "Nhận thông tin ra mắt"
+    "preorder": "Nhận thông tin ra mắt",
+    "service_experience": "Đồng hành trải nghiệm",
+    "service_care": "Đồng hành chăm bệnh"
   },
   "announcement": {
     "badge": "Tin tức & Cẩm nang",
