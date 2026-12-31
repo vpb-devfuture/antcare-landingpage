@@ -373,27 +373,13 @@ const LandingPage = () => {
 </section>
 {/*  3. Expert Section (Góc nhìn Chuyên gia)  */}
 
-{/*  3.2. 3 Trụ Dịch vụ Đồng hành  */}
-<section className="py-10 md:py-14 bg-white" id="dich-vu-dong-hanh">
-  <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 space-y-6 md:space-y-8">
-    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
+{/*  3.1. Khách hàng nói về ANTCARE  */}
+<section className="py-4 md:py-6 bg-[#faf8fd]" id="khach-hang-noi-ve-antcare">
+  <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-purple-100 bg-white">
       <img
-        src="/images/dong-hanh-kham-benh-banner.jpg"
-        alt="Đồng hành Khám bệnh – Hỗ trợ đặt khám trước, đưa đi khám tại viện, hỗ trợ đưa đón"
-        className="w-full h-auto object-cover"
-      />
-    </div>
-    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
-      <img
-        src="/images/dong-hanh-trai-nghiem-banner.jpg"
-        alt="Đồng hành Trải nghiệm – Workshop thủ công, vận động, công nghệ hàng tháng cho cha mẹ vui khỏe"
-        className="w-full h-auto object-cover"
-      />
-    </div>
-    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
-      <img
-        src="/images/dong-hanh-cham-benh-banner.jpg"
-        alt="Đồng hành Chăm bệnh – Linh hoạt đăng ký dịch vụ theo giờ, theo ca, an tâm gia đình"
+        src="/images/cau-chuyen-khach-hang.jpg"
+        alt="Khách hàng nói về ANTCARE – Câu chuyện đồng hành từ khách hàng"
         className="w-full h-auto object-cover"
       />
     </div>
@@ -401,7 +387,7 @@ const LandingPage = () => {
 </section>
 
 {/*  3.5. Why Antcare Section (Tại sao chọn Antcare ?)  */}
-<section className="py-10 md:py-16 bg-[#F9F6F3] relative overflow-hidden" id="tai-sao-la-antcare">
+<section className="pt-4 pb-10 md:pt-6 md:pb-14 bg-[#F9F6F3] relative overflow-hidden" id="tai-sao-la-antcare">
   <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
     <div className="w-full bg-white/95 backdrop-blur-md rounded-3xl border border-plum-deep/10 shadow-xl p-6 sm:p-8 lg:p-10 reveal">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -478,6 +464,15 @@ const LandingPage = () => {
                         { icon: "🧘", text: "Workshop vận động: Bài tập cân bằng chống ngã, Bài tập nâng cơ, khỏe chân", other: "dash" },
                         { icon: "🎨", text: "Workshop thủ công truyền thống: hoa giấy, gói bánh, đồ handmade tặng con cháu", other: "dash" },
                         { icon: "💬", text: "Trò chuyện cùng ông bà, gửi ảnh và cảm nhận cho gia đình sau mỗi buổi", other: "Tùy người" },
+                      ],
+                    },
+                    {
+                      group: "🩺 ĐỒNG HÀNH TRỢ LÝ SỨC KHỎE",
+                      rows: [
+                        { icon: "🏡", text: "Thăm nhà hàng tuần & Kiểm tra chỉ số sức khỏe sinh tồn và thông báo cho gia đình", other: "dash" },
+                        { icon: "💪", text: "Cùng tập Bài tập thể chất & trí não: theo chuẩn Senior Fitness & Active Ageing", other: "dash" },
+                        { icon: "🚶", text: "Tâm sự, đi dạo & trải nghiệm công nghệ mới cùng ông bà", other: "Tùy người" },
+                        { icon: "📞", text: "Gọi điện nhắc nhở uống thuốc mỗi ngày", other: "dash" },
                       ],
                     },
                     {
@@ -590,8 +585,28 @@ const LandingPage = () => {
 
 
 
+{/*  5.5. 2 Banner Dịch vụ Đồng hành  */}
+<section className="py-8 md:py-12 bg-white">
+  <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 space-y-6 md:space-y-8">
+    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
+      <img
+        src="/images/hay-de-antcare-di-cung-ban.jpg"
+        alt="Hãy để ANTCARE đi cùng bạn – Đồng hành khám bệnh & Đồng hành trợ lý sức khỏe"
+        className="w-full h-auto object-cover"
+      />
+    </div>
+    <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-purple-100">
+      <img
+        src="/images/dong-hanh-trai-nghiem-cung-antcare.jpg"
+        alt="Đồng hành trải nghiệm cùng ANTCARE – Workshop vận động, công nghệ, chăm sóc sức khỏe tuổi già"
+        className="w-full h-auto object-cover"
+      />
+    </div>
+  </div>
+</section>
+
 {/*  6. Pricing Packages (Gói Chăm sóc Linh hoạt)  */}
-<section className="hidden bg-plum-deep py-8 md:py-12 text-white scroll-mt-20" id="goi-cham-soc-linh-hoat">
+<section className="bg-plum-deep py-8 md:py-12 text-white scroll-mt-20" id="goi-cham-soc-linh-hoat">
   <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
     <div className="text-center mb-6 reveal">
       <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-white">{tr("Gói Chăm sóc Linh hoạt", "Flexible Care Packages")}</h2>
@@ -761,67 +776,38 @@ const LandingPage = () => {
             </tr>
           </thead>
           <tbody className="text-on-surface text-xs sm:text-sm md:text-[13.5px]">
-            {/*  Group 1: {tr("Gói An Tâm Nhà Cửa", "Peace of Mind Home Care")}  */}
-            <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
-              <td rowSpan={3} className="py-2 px-3.5 md:py-2.5 md:px-4 font-bold text-plum-deep text-center bg-surface-container-low border-r border-b border-surface-lavender align-middle text-sm md:text-base">
-                {tr("Gói An Tâm Nhà Cửa", "Peace of Mind Home Care")}
-              </td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Gói lẻ", "Single Session")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("4 tiếng/ ca", "4 hours / session")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">490.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">459.000</td>
-            </tr>
-            <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Gói tháng", "Monthly Package")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("4 ca/ tháng", "4 sessions / month")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right text-on-surface-variant/40">—</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">1.690.000</td>
-            </tr>
-            <tr className="border-b-2 border-surface-lavender/80 hover:bg-surface-mist/50 transition-colors">
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Trọn gói chăm sóc", "Full Care Bundle")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("4 ca nhà cửa + 4 ca Sức khỏe", "4 Home sessions + 4 Health sessions")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right text-on-surface-variant/40">—</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">3.750.000</td>
-            </tr>
-
             {/*  Group 2: {tr("Gói Đồng Hành Khám Bệnh", "Hospital Companionship Package")}  */}
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
-              <td rowSpan={5} className="py-2 px-3.5 md:py-2.5 md:px-4 font-bold text-plum-deep text-center bg-surface-container-low border-r border-b border-surface-lavender align-middle text-sm md:text-base">
+              <td rowSpan={4} className="py-2 px-3.5 md:py-2.5 md:px-4 font-bold text-plum-deep text-center bg-surface-container-low border-r border-b border-surface-lavender align-middle text-sm md:text-base">
                 {tr("Gói Đồng Hành Khám Bệnh", "Hospital Companionship Package")}
               </td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 3 giờ)", "Medical Checkup (≤ 3 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("3 giờ", "3 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">450.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">450.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">350.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">350.000</td>
             </tr>
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 4 giờ)", "Medical Checkup (≤ 4 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("4 giờ", "4 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">550.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">550.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">450.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">450.000</td>
             </tr>
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 6 giờ)", "Medical Checkup (≤ 6 hrs)")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("6 giờ", "6 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">750.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">750.000</td>
-            </tr>
-            <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 8 giờ)", "Medical Checkup (≤ 8 hrs)")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("8 giờ", "8 hours")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">950.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">950.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">650.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">650.000</td>
             </tr>
             <tr className="border-b-2 border-surface-lavender/80 hover:bg-surface-mist/50 transition-colors">
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Vượt giờ", "Overtime")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("Mỗi giờ", "Per hour")}</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">100.000</td>
-              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">100.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Khám bệnh (≤ 8 giờ)", "Medical Checkup (≤ 8 hrs)")}</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant">{tr("8 giờ", "8 hours")}</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-right font-medium">800.000</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 text-right font-bold text-earth-orange-bright bg-earth-orange-bright/5">800.000</td>
             </tr>
 
             {/*  Group 3: {tr("Dịch vụ Khác", "Other Services")}  */}
             <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
-              <td rowSpan={2} className="py-2 px-3.5 md:py-2.5 md:px-4 font-bold text-plum-deep text-center bg-surface-container-low border-r border-surface-lavender align-middle text-sm md:text-base">
+              <td rowSpan={3} className="py-2 px-3.5 md:py-2.5 md:px-4 font-bold text-plum-deep text-center bg-surface-container-low border-r border-surface-lavender align-middle text-sm md:text-base">
                 {tr("Dịch vụ Khác", "Other Services")}
               </td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Chăm sóc người ốm tại nhà/ bệnh viện", "In-home / Hospital sick care")}</td>
@@ -830,11 +816,18 @@ const LandingPage = () => {
                 {tr("từ 650.000 đ/ngày", "from 650,000 VND / day")}
               </td>
             </tr>
-            <tr className="hover:bg-surface-mist/50 transition-colors">
+            <tr className="border-b border-surface-lavender hover:bg-surface-mist/50 transition-colors">
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Tập phục hồi chức năng", "Rehabilitation therapy")}</td>
               <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant text-center text-on-surface-variant/40">—</td>
               <td colSpan={2} className="py-1.5 px-3.5 md:py-2 md:px-4 text-center font-bold text-earth-orange-bright bg-earth-orange-bright/5 text-sm md:text-base">
                 {tr("từ 700.000 đ/ca", "from 700,000 VND / session")}
+              </td>
+            </tr>
+            <tr className="hover:bg-surface-mist/50 transition-colors">
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender font-semibold text-plum-deep">{tr("Gói Đồng hành Trải nghiệm", "Experience Companionship Package")}</td>
+              <td className="py-1.5 px-3.5 md:py-2 md:px-4 border-r border-surface-lavender text-on-surface-variant text-center text-on-surface-variant/40">—</td>
+              <td colSpan={2} className="py-1.5 px-3.5 md:py-2 md:px-4 text-center font-bold text-earth-orange-bright bg-earth-orange-bright/5 text-sm md:text-base">
+                {tr("từ 500.000", "from 500,000 VND")}
               </td>
             </tr>
           </tbody>

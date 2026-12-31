@@ -1,0 +1,17 @@
+<!DOCTYPE html>')) {
+    const obj = JSON.parse(lines[i]);
+    const findHtml = (o) => {
+      if (typeof o === 'string' && o.includes('<!DOCTYPE html>') && o.includes('lua-dao-nguoi-cao-tuoi')) {
+        if (o.length > best.length) best = o;
+      }
+      if (Array.isArray(o)) o.forEach(findHtml);
+      else if (o && typeof o === 'object') Object.keys(o).forEach(k => findHtml(o[k]));
+    };
+    findHtml(obj);
+    if (best) break;
+  }
+}
+const start = best.indexOf('<!DOCTYPE html>');
+fs.writeFileSync('scratch/user_4_articles_dec31.html', best.slice(start), 'utf8');
+console.log('Extracted bytes:', best.slice(start).length);
+"

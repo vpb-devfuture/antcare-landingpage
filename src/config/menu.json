@@ -25,6 +25,11 @@
         "i18nKey": "menu.service_care"
       },
       {
+        "id": "service_health_assistant",
+        "path": "/dich-vu#tai-sao-la-antcare",
+        "i18nKey": "menu.service_health_assistant"
+      },
+      {
         "id": "service_process",
         "path": "/dich-vu#quy-trinh-hoat-dong",
         "i18nKey": "menu.service_process"
