@@ -23,7 +23,7 @@ const Footer = () => {
           <p className="text-xs sm:text-sm text-white/85 leading-relaxed font-normal">
             {isEn 
               ? "ANTCARE is a Vietnamese functional underwear brand featuring washable and reusable period panties and light incontinence panties, originating from elderly and women's healthcare services in Hanoi."
-              : "ANTCARE là thương hiệu đồ lót chức năng của Việt Nam, gồm quần kinh nguyệt và quần chống són tiểu giặt và dùng lại được, bắt nguồn từ dịch vụ chăm sóc sức khỏe người cao tuổi và phụ nữ tại Hà Nội."}
+              : "ANTCARE là dịch vụ đồng hành đi khám bệnh và trợ lý chăm sóc sức khỏe tại nhà tại Hà Nội và các tỉnh miền Bắc."}
           </p>
         </div>
 
@@ -125,7 +125,7 @@ const Footer = () => {
       </div>
 
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 md:px-8 pt-4 border-t border-white/10 text-center text-white/60 text-xs">
-        © 2026 <strong className="text-white font-semibold">ANTCARE – Kiến chăm tổ</strong>. Thương hiệu đồ lót chức năng Việt Nam.
+        © 2026 <strong className="text-white font-semibold">ANTCARE – Kiến chăm tổ</strong>. Dịch vụ đồng hành đi khám bệnh và trợ lý chăm sóc sức khỏe tại nhà.
       </div>
     </footer>
   );

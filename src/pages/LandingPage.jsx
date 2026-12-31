@@ -63,9 +63,7 @@ const LandingPage = () => {
   };
 
   useEffect(() => {
-    document.title = isEn 
-      ? "ANTCARE – Elder Care at Home in Hanoi"
-      : "ANTCARE – Kiến chăm tổ | Chăm sóc người cao tuổi tại nhà Hà Nội";
+    document.title = "ANTCARE – Kiến chăm tổ | Dịch vụ đồng hành đi khám bệnh và trợ lý chăm sóc sức khỏe tại nhà";
     getLandingPageData().then(data => {
       setPageData(data);
       setIsLoading(false);
@@ -216,7 +214,7 @@ const LandingPage = () => {
         {/* Desktop Background Image (Hidden on Mobile) */}
         <img 
           src="/images/hero-bg.jpg" 
-          alt="ANTCARE – Đồng hành cùng gia đình bạn mỗi ngày" 
+          alt="ANTCARE – Dịch vụ đồng hành đưa đi khám bệnh và trợ lý chăm sóc sức khỏe tại nhà" 
           className="hidden sm:block absolute inset-0 w-full h-full object-cover object-center z-0 pointer-events-none" 
         />
 
@@ -241,7 +239,7 @@ const LandingPage = () => {
                 className="w-[155px] sm:w-[175px] h-auto object-contain drop-shadow-xs mx-auto mb-1.5" 
               />
               <p className="font-semibold text-slate-600 text-[15.5px] tracking-tight text-center mb-4">
-                {tr("Đồng hành cùng gia đình bạn mỗi ngày", "Gentle every day, peaceful at all times")}
+                <span className="block">Dịch vụ đồng hành đưa đi khám bệnh</span><span className="block">và trợ lý chăm sóc sức khỏe tại nhà</span>
               </p>
 
               {/* Mobile Buttons */}
@@ -271,7 +269,7 @@ const LandingPage = () => {
             <div className="flex flex-col items-center justify-center gap-1 mb-5 text-center w-full">
               <img src="/images/hero-logo-text.png" alt="ANTCARE – Kiến chăm tổ – Chăm sóc người cao tuổi tại Hà Nội" className="w-[200px] md:w-[245px] lg:w-[270px] h-auto object-contain drop-shadow-sm mx-auto my-1" />
               <h1 className="font-semibold text-slate-500 text-[21px] md:text-[24px] lg:text-[26px] tracking-tight whitespace-nowrap text-center mt-1 w-full">
-                {tr("Đồng hành cùng gia đình bạn mỗi ngày", "Gentle every day, peaceful at all times")}
+                <span className="block">Dịch vụ đồng hành đưa đi khám bệnh</span><span className="block">và trợ lý chăm sóc sức khỏe tại nhà</span>
               </h1>
             </div>
 
